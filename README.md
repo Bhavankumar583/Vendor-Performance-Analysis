@@ -44,11 +44,5 @@ The dashboard provides insights into:
 
 ---
 
-## 📸 Dashboard Preview
-
-![Dashboard Preview](dashboard_preview.png)
-
----
-
 ## 👨‍💻 Author
 BhavanKumar S
